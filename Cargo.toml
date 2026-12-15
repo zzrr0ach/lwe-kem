@@ -1,0 +1,9 @@
+[package]
+name = "lwe-kem"
+version = "0.1.0"
+edition = "2021"
+description = "KEM educativo basado en LWE (estilo Regev + transformada Fujisaki-Okamoto)"
+license = "MIT"
+repository = "https://github.com/zzrr0ach/lwe-kem"
+
+[dependencies]
